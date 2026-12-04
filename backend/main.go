@@ -1,8 +1,8 @@
 package main
 
 import (
-	"backend/backend/middleware"
-	"backend/backend/routes"
+	"backend/middleware"
+	"backend/routes"
 	"log"
 	"os"
 	"time"
