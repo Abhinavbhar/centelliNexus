@@ -79,7 +79,7 @@ func main() {
 	// Protected routes
 	protected := app.Group("/", middleware.AuthMiddleware)
 
-	//protected.Get("/article/upvote", UpvoteArticle)
+	protected.Post("/article/upvote", routes.UpvoteArticle(db))
 	protected.Post("/article/upload", routes.CreateBlog(db))
 
 	// Start server
